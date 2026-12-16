@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>Freetown Rentals</title>
+    <meta
+      name="description"
+      content="Safe, verified rooms for students in Freetown. No agents and no viewing fees."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Syne:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-p="home">
+    <div id="cur" aria-hidden="true"></div>
+    <header class="nav">
+      <a class="logo" href="#home">Freetown Rentals</a>
+      <nav class="links" aria-label="Main">
+        <a href="#home">Home</a><a href="#rooms">Rooms</a
+        ><a href="#vetting">Vetting</a><a href="#about">About</a
+        ><a href="#contact">Contact</a>
+      </nav>
+      <a class="btn s" href="#contact">List a room</a>
+    </header>
+
+    <!-- HOME PAGE: scene 1 (hero) and scene 2 (rooms) inside one stage -->
+    <section class="pg" id="home">
+      <main class="stage pre" id="stage">
+        <img class="plate p1" src="images/hero-1.jpg" alt="" />
+        <img class="plate p2" src="images/hero-2.jpg" alt="" />
+        <div class="shade"></div>
+        <div class="fg" aria-hidden="true">
+          <div class="word">
+            <span
+              ><i>F</i><i>r</i><i>e</i><i>e</i><i>t</i><i>o</i><i>w</i
+              ><i>n</i></span
+            >
+          </div>
+          <svg
+            class="mound mL"
+            viewBox="0 0 720 300"
+            preserveAspectRatio="none"
+          >
+            <path d="M0 300V40Q260 70 720 300Z" fill="#0b1712" />
+            <path
+              d="M0 40Q260 70 720 300"
+              fill="none"
+              stroke="#c5794b"
+              stroke-width="3"
+            />
+          </svg>
+          <svg
+            class="mound mR"
+            viewBox="0 0 720 300"
+            preserveAspectRatio="none"
+          >
+            <path d="M720 300V40Q460 70 0 300Z" fill="#0b1712" />
+            <path
+              d="M720 40Q460 70 0 300"
+              fill="none"
+              stroke="#c5794b"
+              stroke-width="3"
+            />
+          </svg>
+        </div>
+        <div class="ui h1">
+          <h1 class="h1t"><span>Find a safe room in 48 hours.</span></h1>
+          <p class="h1b">
+            <span
+              >Verified rooms in Freetown, real prices and a direct line to the
+              landlord.</span
+            >
+          </p>
+          <div class="find">
+            <div class="tabs" id="tabs" role="group" aria-label="Move-in time">
+              <button class="tab on" data-f="n">Tonight</button
+              ><button class="tab" data-f="w">This weekend</button
+              ><button class="tab" data-f="">Next week</button>
+            </div>
+            <div class="frow">
+              <input
+                id="qq"
+                aria-label="Area or campus"
+                placeholder="Area or campus"
+              /><button class="btn" id="go">Show rooms</button>
+            </div>
+          </div>
+          <p class="hint">Scroll or press ↓ to see rooms</p>
+          <div id="feat" hidden></div>
+          <label class="add hp"
+            >Change hero photo<input
+              type="file"
+              accept="image/*"
+              data-k="hero-1"
+          /></label>
+          <div class="caps">
+            <div class="cap" style="left: calc(37u)">
+              <div class="mi">
+                <b>01</b><span>Verified in<br />24 hours.</span>
+              </div>
+            </div>
+            <div class="cap" style="left: calc(411u)">
+              <div class="mi">
+                <b>02</b><span>Zero agent and<br />viewing fees.</span>
+              </div>
+            </div>
+            <div class="cap" style="left: calc(786u)">
+              <div class="mi">
+                <b>03</b><span>Water and fences<br />checked on site.</span>
+              </div>
+            </div>
+            <div class="cap" style="left: calc(1173u)">
+              <div class="mi">
+                <b>04</b><span>Direct line to<br />the landlord.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="ui s2">
+          <h2 class="s2h" data-a="0" data-b="100">
+            Rooms ready<br />for you<br />tonight.
+          </h2>
+          <p class="s2p" data-a="100" data-b="0">
+            Every room here is vacant, checked and priced in full. Pick one,
+            unlock the landlord’s direct line with your student ID, and move in
+            within 48 hours. No agents and no viewing fees.
+          </p>
+          <a
+            class="arw"
+            href="#rooms"
+            data-a="100"
+            data-b="0"
+            aria-label="See all rooms"
+            ><svg
+              viewBox="0 0 26 26"
+              fill="none"
+              stroke="#ede3da"
+              stroke-width="1.5"
+            >
+              <path d="M3 23 23 3M8 3h15v15" /></svg
+          ></a>
+          <label class="add hp" data-a="0" data-b="0"
+            >Change hero photo<input
+              type="file"
+              accept="image/*"
+              data-k="hero-2"
+          /></label>
+          <div class="cards">
+            <a class="cd" href="#rooms" data-a="0" data-b="300"
+              ><i class="ci ci1"></i><span>Private rooms</span></a
+            ><a class="cd" href="#rooms" data-a="150" data-b="150"
+              ><i class="ci ci2"></i><span>Shared flats</span></a
+            ><a class="cd" href="#rooms" data-a="300" data-b="0"
+              ><i class="ci ci3"></i><span>Studios</span></a
+            >
+          </div>
+        </div>
+      </main>
+    </section>
+
+    <!-- ROOMS PAGE: cards are built by js/main.js from the rooms list -->
+    <section class="pg" id="rooms">
+      <div class="wrap sec" style="padding-top: 44px">
+        <h2>Find a room</h2>
+        <p class="m">Every room is vacant, checked and priced in full.</p>
+        <input
+          id="q"
+          aria-label="Search rooms"
+          placeholder="Search by name or area"
+          style="max-width: 440px; margin: 18px 0 14px"
+        />
+        <div class="ctl">
+          <label
+            >Max price NLe <output id="pv">3,000</output
+            ><input
+              type="range"
+              id="pr"
+              min="1000"
+              max="3000"
+              step="100"
+              value="3000" /></label
+          ><label
+            >Sort
+            <select id="so">
+              <option value="">Featured</option>
+              <option value="a">Price: low to high</option>
+              <option value="d">Price: high to low</option>
+            </select></label
+          >
+        </div>
+        <div class="chips" id="flt" role="group" aria-label="Filters">
+          <button class="chip on" data-f="">All</button
+          ><button class="chip" data-f="n">Tonight</button
+          ><button class="chip" data-f="w">This weekend</button
+          ><button class="chip" data-f="3">Running water</button
+          ><button class="chip" data-f="4">Fenced</button
+          ><button class="chip" data-f="5">Shared flat</button
+          ><button class="chip" data-f="s">Saved ♥</button>
+        </div>
+        <div class="grid" id="list"></div>
+      </div>
+    </section>
+
+    <section class="pg" id="vetting">
+      <div class="wrap sec" style="padding-top: 44px">
+        <h2>How every room is vetted</h2>
+        <p class="m" style="margin-bottom: 26px">
+          A student representative visits each property within 24 hours of
+          listing.
+        </p>
+        <div class="card step">
+          <i>1</i>
+          <div>
+            <h3>Running water</h3>
+            <p>Active tank or well confirmed on the visit.</p>
+          </div>
+          <span class="ok"
+            ><svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true">
+              <path
+                d="M3 10.5l4.5 4.5L17 5"
+                pathLength="1"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              /></svg
+            >Checked</span
+          >
+        </div>
+        <div class="card step">
+          <i>2</i>
+          <div>
+            <h3>Compound fencing</h3>
+            <p>Perimeter fence and gate in working order.</p>
+          </div>
+          <span class="ok"
+            ><svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true">
+              <path
+                d="M3 10.5l4.5 4.5L17 5"
+                pathLength="1"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              /></svg
+            >Checked</span
+          >
+        </div>
+        <div class="card step">
+          <i>3</i>
+          <div>
+            <h3>Secure locks</h3>
+            <p>Doors and windows lock properly.</p>
+          </div>
+          <span class="ok"
+            ><svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true">
+              <path
+                d="M3 10.5l4.5 4.5L17 5"
+                pathLength="1"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              /></svg
+            >Checked</span
+          >
+        </div>
+        <div class="card step">
+          <i>4</i>
+          <div>
+            <h3>Final price</h3>
+            <p>Rent confirmed up front. No viewing fee and no hidden fees.</p>
+          </div>
+          <span class="ok"
+            ><svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true">
+              <path
+                d="M3 10.5l4.5 4.5L17 5"
+                pathLength="1"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              /></svg
+            >Checked</span
+          >
+        </div>
+        <a class="btn" href="#contact">List your room</a>
+      </div>
+    </section>
+
+    <section class="pg" id="about">
+      <div class="wrap sec" style="padding-top: 44px">
+        <h2>A safe place to land when housing falls through.</h2>
+        <div class="two" style="margin-top: 22px">
+          <div>
+            <p class="m" style="margin-bottom: 14px">
+              Every year students arrive in Freetown from Bo, Kenema and Makeni,
+              or lose their rooms without warning. Street agents charge
+              non-refundable viewing fees and scams are common.
+            </p>
+            <p class="m">
+              We connect students directly with verified landlords, so finding a
+              room takes days, not weeks.
+            </p>
+          </div>
+          <div class="card">
+            <div class="ph" data-k="about" style="height: 260px">
+              <img
+                src="images/about.jpg"
+                alt="Students outside a rented house in Freetown"
+                loading="lazy"
+                onerror="this.remove()"
+              /><label class="add"
+                >Add photo<input type="file" accept="image/*" data-k="about"
+              /></label>
+            </div>
+          </div>
+        </div>
+        <div class="tiles">
+          <div class="tile">
+            <h3>Students first</h3>
+            <p>Fast answers when you have days, not weeks.</p>
+          </div>
+          <div class="tile">
+            <h3>Verified</h3>
+            <p>Every space is checked before it is shown.</p>
+          </div>
+          <div class="tile">
+            <h3>Fair</h3>
+            <p>Clear prices and zero viewing fees.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pg" id="contact">
+      <div class="wrap sec" style="padding-top: 44px">
+        <h2>We’re here to help.</h2>
+        <p class="m" style="margin-bottom: 24px">
+          Ask about a room, report a problem, or list a vacancy.
+        </p>
+        <div class="two">
+          <div class="pan bl">
+            <h3>Get in touch</h3>
+            <div class="kv">
+              <span>Email</span><span>support@freetownrental.example</span
+              ><span>Phone</span><span>+232 00 000 000</span><span>Address</span
+              ><span>Freetown, Sierra Leone</span><span>Hours</span
+              ><span>Mon to Sat, 8:00 to 18:00</span>
+            </div>
+          </div>
+          <form class="pan" id="f">
+            <h3>Send a message</h3>
+            <input
+              aria-label="Your name"
+              placeholder="Your name"
+              required
+            /><input
+              type="email"
+              aria-label="Your email"
+              placeholder="Your email"
+              required
+            /><textarea
+              aria-label="Message"
+              placeholder="How can we help?"
+              required
+            ></textarea
+            ><button class="btn" type="submit">Send message</button>
+            <p class="m" id="ok" role="status" style="margin-top: 10px"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <a href="#contact">Emergency support</a
+      ><a href="#about">Student tenancy rights</a
+      ><a href="#vetting">Safety checklist</a>
+    </footer>
+    <dialog id="dlg">
+      <h3 id="dn">Unlock contact</h3>
+      <p class="m" style="margin-top: 8px">
+        Enter your student ID to see the landlord’s direct line.
+      </p>
+      <form id="df">
+        <input
+          id="sid"
+          aria-label="Student ID number"
+          placeholder="Student ID number"
+          required
+        /><button class="btn" type="submit">Unlock contact</button>
+      </form>
+      <p class="m" id="dr" role="status" style="margin-top: 10px"></p>
+      <button class="btn k" id="dx" type="button">Close</button>
+    </dialog>
+    <script src="js/main.js"></script>
+    <script src="js/photos.js"></script>
+  </body>
+</html>
